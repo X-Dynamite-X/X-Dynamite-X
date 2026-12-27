@@ -20,36 +20,49 @@ My open-source desktop app for running projects on your own machine: local `.tes
 
 ## Applications I have built
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/scale-loop.webp" width="100%" alt="Two databases exchanging data" />
-      <h3>1M+ registered users</h3>
-      <p>Technical lead for the four developers behind this e-commerce platform. One database takes the writes, another answers the reads.</p>
-      <p><sub>Laravel, MariaDB replication, Linux</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/sadd-loop.webp" width="100%" alt="A wall stopping threats while clean data passes" />
-      <h3><a href="https://sadd.roayatalmostaqbal.net">SADD</a></h3>
-      <p>A security platform that runs 15+ scanners against a website. An AI agent then removes the false alarms and writes the plan to fix what is real.</p>
-      <p><sub>Django, MariaDB, Celery, Redis, Gemini</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/shopjo-loop.webp" width="100%" alt="A website and a phone app sharing one API" />
-      <h3>ShopJo</h3>
-      <p>A marketplace for many vendors. The website and the Flutter app share one Laravel API, with live messaging and Google sign-in.</p>
-      <p><sub>Laravel, Nuxt, Flutter, Reverb</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/psychai-loop.webp" width="100%" alt="A clock with 48 ticks" />
-      <h3><a href="https://github.com/X-Dynamite-X/PsychAI">PsychAI</a></h3>
-      <p>An Arabic mental-health chatbot. I led a team of three from idea to a working product in 48 hours at Salam Hack 2025.</p>
-      <p><sub>Laravel, PHP, MySQL, Gemini</sub></p>
-    </td>
-  </tr>
-</table>
+<img src="assets/scale-loop.webp" width="360" align="left" alt="Two databases exchanging data" />
+
+### 1M+ registered users
+
+An e-commerce platform. I led its four developers. One database takes the writes and another answers the reads.
+
+<sub>Laravel, MariaDB replication, Linux</sub>
+
+<br clear="both" />
+
+<img src="assets/sadd.webp" width="360" align="left" alt="The SADD overview page, with a security score and the number of problems at each level" />
+
+### SADD
+
+Checks a website with 15+ security scanners. An AI agent then removes the false alarms and writes the plan to fix what is real.
+
+<sub>Django, MariaDB, Celery, Redis, Gemini</sub>
+
+[Open SADD](https://sadd.roayatalmostaqbal.net) (needs an account)
+
+<br clear="both" />
+
+<img src="assets/shopjo.webp" width="360" align="left" alt="The ShopJo products page in Arabic, with watches, prices and filters" />
+
+### ShopJo
+
+One marketplace for many shops. The website and the phone app share the same API, with live messages and Google sign-in.
+
+<sub>Laravel, Nuxt, Flutter, Reverb</sub>
+
+<br clear="both" />
+
+<img src="assets/psychai.webp" width="360" align="left" alt="The PsychAI chat in Arabic, asking what you want to talk about: anxiety, depression, burnout or impostor syndrome" />
+
+### PsychAI
+
+An Arabic mental-health chatbot. I led a team of three, and we built it in 48 hours at Salam Hack 2025.
+
+<sub>Laravel, MySQL, Gemini</sub>
+
+[See the code](https://github.com/X-Dynamite-X/PsychAI)
+
+<br clear="both" />
 
 ## Tools I publish
 
