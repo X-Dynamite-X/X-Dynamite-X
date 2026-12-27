@@ -73,7 +73,7 @@ My open-source desktop app for running projects on your own machine: local `.tes
 ## My year on GitHub
 
 <a href="https://github.com/X-Dynamite-X?tab=repositories">
-  <img src="assets/activity.svg" width="100%" alt="1,202 contributions in the last year, drawn as a city with one building for each week, and 38 public repositories" />
+  <img src="assets/activity.svg" width="100%" alt="My contributions in the last year, drawn as a city with one building for each week, with my public repositories and main languages" />
 </a>
 
 ## Tell me what you want to build
